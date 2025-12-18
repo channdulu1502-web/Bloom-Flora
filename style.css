@@ -1,0 +1,256 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #fff6f9;
+}
+
+.header{
+    background: linear-gradient(135deg, #ff9aa2, #ffb7b2);
+    padding: 20px;
+    text-align: center;
+}
+
+.header h1{
+    color: white;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.menu{
+    margin-top: 10px;
+    position: absolute;
+    top: 30px;
+    left: 1100px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: white;
+    margin: 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.menu a:hover{
+    text-decoration: underline;
+}
+
+.flower{
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #ffe4e9;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+
+.flower h2{
+    font-size: 30px;
+    color: #c9184a;
+    margin-bottom: 10px;
+}
+
+.flower p{
+    font-size: 18px;
+    color: #555;
+}
+.products{
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.products h3{
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #c9184a;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+.card{
+    background: white;
+    border-radius: 12px;
+    border-top-left-radius: 80px;
+    border-top-right-radius: 80px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    
+}
+.caption{
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #c9184a;
+    background-color: #fff;
+}
+.offer{
+    color: aliceblue;
+}
+.offers{
+    padding: 40px 20px;
+    background: #f5a9c2;
+    text-align: center;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+}
+
+.offers h3{
+    font-size: 28px;
+    color: #c9184a;
+    margin-bottom: 25px;
+}
+
+.gallery-offer{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.folder{
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.folder:hover{
+    transform: translateY(-6px);
+}
+
+.folder img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.caption{
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #c9184a;
+    text-transform: capitalize;
+}
+
+.offer-slogans p{
+    font-size: 16px;
+    color: #c9184a;
+    text-align: center;
+    line-height: 1.6;
+    font-weight: 600;
+}
+.about{
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.about h2{
+    text-align: center;
+    color: #c9184a;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about p{
+    font-size: 17px;
+    line-height: 1.7;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.about .tagline{
+    text-align: center;
+    font-size: 18px;
+    color: #c9184a;
+    margin-top: 25px;
+}
+
+.shop{
+    text-align: center;
+    
+}
+.shop h2{
+    padding-bottom: 20px;
+    padding-top: 6px;
+}
+.contact{
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: pink;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.contact h4{
+    font-size: 24px;
+    color: #c9184a;
+    margin-bottom: 15px;
+}
+
+.contact p{
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+.map{
+    margin-top: 20px;
+    width: 100%;
+    height: 350px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.map iframe{
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+.call-link{
+    color: #c9184a;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.call-link:hover{
+    text-decoration: underline;
+}
+.email-link{
+    color:#c9184a ;
+    font-weight:bold ;
+    text-decoration: none;
+}
+.email-link:hover{
+    text-decoration: underline;
+}
+@media (max-width: 600px){
+    .map{
+        height: 250px;
+    }
+}
